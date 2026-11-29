@@ -47,7 +47,7 @@ window.GTAV.story = {
       "choiceNote": null,
       "gold": [
         "Not a Scratch - Deliver the repo car with minimal damage",
-        "Focused - Use Franklin's special ability for 7 seconds",
+        "Focused Driver - Use Franklin's special ability for 7 seconds",
         "Winner - Win the race against Lamar",
         "We Come In Peace - Avoid hitting the aliens at the movie studio"
       ],
@@ -93,7 +93,7 @@ window.GTAV.story = {
       "choice": null,
       "choiceNote": null,
       "gold": [
-        "Mission Time - Complete within 5:00",
+        "Time - Complete within 5:00",
         "Can't Touch This - Take no damage during the fight with Simeon",
         "Dirt Nap - Knock out the gardener with a stealth attack"
       ],
@@ -117,13 +117,13 @@ window.GTAV.story = {
       "choiceNote": null,
       "gold": [
         "Quick Catch - Rescue Jimmy within 10 seconds",
-        "Not a Scratch - Deliver Amanda's car with no damage"
+        "Not a Scratch - Deliver Amanda's car with minimal damage"
       ],
       "note": null,
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Father_Son",
       "wiki": "https://gta.fandom.com/wiki/Father/Son",
       "unlocks": [
-        "Vehicle-storage properties (garages, helipads, marina slips) become purchasable - the $30,000 garages are the cheapest route through the misc 5-properties task."
+        "Garages become purchasable from here - the $30,000 garages are the cheapest route through the misc 5-properties task."
       ]
     },
     {
@@ -237,7 +237,7 @@ window.GTAV.story = {
       "choiceNote": "Choose Smart - the Bugstars + BZ Gas setups are quick and IGN calls the Loud route more dangerous for no listed extra reward.",
       "gold": [
         "Mission Time - Complete within 8 minutes",
-        "Perfect Picture - Capture all 3 security features in 1 picture"
+        "Picture Perfect - Capture all 3 security features in 1 picture"
       ],
       "note": null,
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Casing_the_Jewel_Store",
@@ -342,7 +342,7 @@ window.GTAV.story = {
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Mr._Philips",
       "wiki": "https://gta.fandom.com/wiki/Mr._Philips",
       "unlocks": [
-        "Trevor becomes playable; Maude's bail-bond strand and the five Rampages unlock afterwards."
+        "Trevor becomes playable; Maude's bail-bond strand unlocks afterwards."
       ]
     },
     {
@@ -357,7 +357,7 @@ window.GTAV.story = {
       "choiceNote": null,
       "gold": [
         "Headshots - Kill 5 enemies with headshots",
-        "Mission Time - Complete within 12:30",
+        "Time - Complete within 12:30",
         "Nervous Twitch - Win the race against Ron",
         "6 Bridges, 1 Plane - Fly under 6 bridges along the flight path",
         "Death on a Wing - Kill all bikers while laying on the plane wing"
@@ -383,9 +383,12 @@ window.GTAV.story = {
         "Body Count - Kill 32 enemies",
         "Unmarked - Complete with minimal damage to health and armor",
         "Scrap Man - Destroy 6 vehicles",
-        "Mission Time - Complete within 4:30"
+        "Time - Complete within 4:30"
       ],
       "note": null,
+      "unlocks": [
+        "The five Rampages unlock after this mission."
+      ],
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Trevor_Philips_Industries",
       "wiki": "https://gta.fandom.com/wiki/Trevor_Philips_Industries"
     },
@@ -466,7 +469,7 @@ window.GTAV.story = {
       "gold": [
         "Accuracy - Finish with an accuracy of at least 70%",
         "Headshots - Kill 14 enemies with headshots",
-        "Mission Time - Complete within 9:30",
+        "Time - Complete within 9:30",
         "Focused Killer - Take out 4 enemies while Michael's special ability is active",
         "Unmarked - Finish with hardly any damage to health and armor"
       ],
@@ -487,7 +490,7 @@ window.GTAV.story = {
       "choice": null,
       "choiceNote": null,
       "gold": [
-        "Mission Time - Complete within 7:30",
+        "Time - Complete within 7:30",
         "Accuracy - Finish with an accuracy of at least 60%",
         "Headshots - Kill 10 enemies with headshots"
       ],
@@ -592,7 +595,7 @@ window.GTAV.story = {
         "No Alarms",
         "Container Hunter"
       ],
-      "note": "Gold medals shown are the Freighter approach's (thresholds on the wiki page); the Offshore approach swaps in Show No Mercenary, Salvager (container within 2:00), Mission Time (within 14:30) and Weathering The Storm. Freighter variant IGN page: https://www.ign.com/wikis/grand-theft-auto-5/The_Merryweather_Heist_(Freighter)",
+      "note": "Gold medals shown are the Freighter approach's (thresholds on the wiki page); the Offshore approach swaps in Show No Mercenary, Salvager (container within 2:00), Time (within 14:30) and Weathering The Storm. Freighter variant IGN page: https://www.ign.com/wikis/grand-theft-auto-5/The_Merryweather_Heist_(Freighter)",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/The_Merryweather_Heist_(Off-shore)",
       "wiki": "https://gta.fandom.com/wiki/The_Merryweather_Heist",
       "unlocks": [
@@ -631,7 +634,7 @@ window.GTAV.story = {
       "choice": null,
       "choiceNote": null,
       "gold": [
-        "Mission Time - Complete within 7:00",
+        "Time - Complete within 7:00",
         "Accuracy - Finish with an accuracy of 70% or higher",
         "Headshots - Kill 12 enemies with headshots"
       ],
@@ -727,7 +730,7 @@ window.GTAV.story = {
       "choice": null,
       "choiceNote": null,
       "gold": [
-        "Mission Time - Complete within 5:00",
+        "Time - Complete within 5:00",
         "Undented - Deliver the Trashmaster with no damage",
         "In The Dust - Reach top speed in the Trashmaster"
       ],
