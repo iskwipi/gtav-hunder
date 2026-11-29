@@ -36,6 +36,26 @@
     }
   }
 
+  /* Setup (the chosen route) persists with the state; reset keeps it. */
+  function setSetup(setup) {
+    store.state.setup = setup || null;
+    save();
+    emit();
+  }
+
+  /* Mission rows excluded by the chosen route. Null setup = undecided = show all. */
+  function excludedBySetup(m) {
+    var s = store.state.setup;
+    if (!s) return false;
+    if (s.jewel === "smart" && m.id === "carbine-rifles") return true;
+    if (s.jewel === "loud" && (m.id === "bugstars-equipment" || m.id === "bz-gas-grenades")) return true;
+    if (s.merryweather === "offshore" && m.id === "cargobob") return true;
+    if (s.merryweather === "cargobob" && m.id === "minisub") return true;
+    if (s.bigscore === "obvious" && (m.id === "stingers" || m.id === "gauntlet")) return true;
+    if (s.bigscore === "subtle" && (m.id === "driller" || m.id === "sidetracked")) return true;
+    return false;
+  }
+
   function get(id) { return store.state.checks[id] || 0; }
 
   function set(id, val) {
@@ -48,14 +68,16 @@
   function toggle(id) { set(id, get(id) > 0 ? 0 : 1); }
 
   function resetAll() {
-    store.state = { v: 1, checks: {}, updatedAt: null };
+    /* reset clears progress but keeps the chosen route (clear it separately on the Plan page) */
+    store.state = { v: 1, checks: {}, updatedAt: null, setup: store.state.setup || null };
     save();
     emit();
   }
 
   function replaceState(obj) {
     if (!obj || obj.v !== 1 || typeof obj.checks !== "object") return false;
-    store.state = { v: 1, checks: obj.checks, updatedAt: obj.updatedAt || null };
+    var setup = (obj.setup && typeof obj.setup === "object") ? obj.setup : store.state.setup;
+    store.state = { v: 1, checks: obj.checks, updatedAt: obj.updatedAt || null, setup: setup };
     save();
     emit();
     return true;
@@ -192,13 +214,21 @@
     return { done: done, total: total, pct: total ? (done / total) * 100 : 0 };
   }
 
-  /* Official 100% = the five in-game tracker categories. */
+  /* Official 100% = the five in-game tracker categories, adapted to the chosen route. */
   function officialCategories() {
     var d = store.data;
+    var s = store.state.setup;
     var missionIds = [], endingAny = false, endingDone = false;
     (d.missions || []).forEach(function (m) {
-      if (m.ending) { endingAny = true; if (get("m." + m.id) > 0) endingDone = true; return; }
-      if (m.briefing || m.alt) return; // not part of the per-save official checklist
+      if (m.ending) {
+        /* with a plan, only the chosen ending fills the single slot */
+        if (s && s.ending) {
+          if (m.id === s.ending) { endingAny = true; if (get("m." + m.id) > 0) endingDone = true; }
+        } else { endingAny = true; if (get("m." + m.id) > 0) endingDone = true; }
+        return;
+      }
+      if (m.briefing) return;
+      if (s ? excludedBySetup(m) : m.alt) return;
       missionIds.push("m." + m.id);
     });
     var snfIds = [];
@@ -258,8 +288,10 @@
       .concat((d.storyStocks || []).map(function (s) { return "ss." + s.id; }))
       .concat((d.properties || []).map(function (p) { return "p." + p.id; }));
     var golds = 0, goldPossible = 0;
+    var s = store.state.setup;
     (d.missions || []).forEach(function (m) {
       if (m.ending || m.briefing || m.gold === false) return;
+      if (s ? excludedBySetup(m) : false) return;
       goldPossible++;
       if (get("g." + m.id) > 0) golds++;
     });
@@ -288,6 +320,7 @@
     load: load, save: save, get: get, set: set, toggle: toggle,
     resetAll: resetAll, replaceState: replaceState,
     exportState: exportState, importState: importState,
+    setSetup: setSetup, excludedBySetup: excludedBySetup,
     setData: function (d) {
       store.data = d || {};
       /* mirror for renderer access (app.js reads GTAVStore.data.*) */

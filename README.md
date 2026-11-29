@@ -29,6 +29,7 @@ A local server is preferred so localStorage persists under a stable origin. The 
 
 ## Using the tracker
 
+- **Plan first.** The Plan page (sidebar → Plan, or the dashboard banner on first visit) asks six decisions: the ending, the Jewel Store / Merryweather / Bureau Raid / Big Score approaches, and the goal scope (100% only vs everything). Recommended picks come from the sourced money-max strategy. Applying the plan filters every section to your route: the alternative heist setups and the two endings you did not pick disappear, and the official mission count adapts (66 for the recommended route, 65 with the Loud Jewel Store). The plan persists with your progress, travels inside JSON exports, and survives "Reset all progress" — clear it separately on the Plan page.
 - **Checkboxes** mark items complete. For multi-part objectives (shooting range 6/6, stunt jumps 25/50), ticking the box completes the row's requirement; use the stepper for partial progress.
 - **Medal buttons** (story and S&F rows) track gold medals separately from completion — gold state and completion state never mix.
 - **Miscellaneous** rows linked to a collectible set update automatically from Collectibles. The "5 properties" row updates automatically from properties ticked in Money & Assets.

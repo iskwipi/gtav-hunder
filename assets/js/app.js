@@ -61,6 +61,70 @@
     return '<a class="icon-link" href="' + esc(u) + '" target="_blank" rel="noopener" title="' + esc(label) + '" aria-label="' + esc(label) + '">' + ICON_EXT + "</a>";
   }
 
+  /* ---------- plan (setup) ---------- */
+
+  var PLAN_GROUPS = [
+    { key: "ending", title: "The Ending", rec: "the-third-way", options: [
+      { value: "the-third-way", label: "The Third Way (Deathwish)", desc: "Recommended. All three protagonists survive and keep their cut; the canon ending; unlocks the AuguryInsurance play and the Sasquatch chain." },
+      { value: "something-sensible", label: "Something Sensible (A)", desc: "Kills Trevor permanently - his strand, properties and collectibles become unreachable on this save." },
+      { value: "the-times-come", label: "The Time's Come (B)", desc: "Kills Michael permanently - his strand, properties and collectibles become unreachable on this save." }
+    ] },
+    { key: "jewel", title: "Jewel Store Job approach", rec: "smart", options: [
+      { value: "smart", label: "Smart", desc: "Recommended. Uses Bugstars Equipment + BZ Gas Grenades setups (2 missions)." },
+      { value: "loud", label: "Loud", desc: "Uses the Carbine Rifles setup (1 mission). IGN calls it more dangerous for no extra reward." }
+    ] },
+    { key: "merryweather", title: "Merryweather Heist approach", rec: "offshore", options: [
+      { value: "offshore", label: "Offshore", desc: "Recommended. Uses the Minisub setup." },
+      { value: "cargobob", label: "Cargobob", desc: "Uses the Cargobob setup. IGN lists no take difference." }
+    ] },
+    { key: "bureau", title: "Bureau Raid approach", rec: "firetruck", options: [
+      { value: "firetruck", label: "Firetruck", desc: "Recommended. The verified gold objectives on the site are for this approach; the Rooftop route shares the same mission rows." },
+      { value: "rooftop", label: "Rooftop", desc: "Same mission rows; IGN lists no gold objectives for this approach, so the medal sweep follows the Firetruck list." }
+    ] },
+    { key: "bigscore", title: "The Big Score approach", rec: "obvious", options: [
+      { value: "obvious", label: "Obvious", desc: "Recommended for money: ~$41.66M vs ~$35.56M per protagonist, with Taliana Martinez driving and Karim Denz second. Uses Driller + Sidetracked setups." },
+      { value: "subtle", label: "Subtle", desc: "The gold-medal objectives on this site are verified for this approach (~$35.56M per protagonist). Uses Stingers + Gauntlet setups." }
+    ] },
+    { key: "goal", title: "Goal scope", rec: "everything", options: [
+      { value: "everything", label: "100% and everything", desc: "Recommended. Keeps the Beyond 100% sections (collectibles, money ladder, achievements) in the sidebar." },
+      { value: "official", label: "Official 100% only", desc: "Simplifies the site: Beyond 100% sections are hidden until you switch back." }
+    ] }
+  ];
+
+  function rSetup() {
+    var cur = S.state().setup || {};
+    var out = sectionHead("Plan", "Plan Your Run",
+      "Decide every branching route once; the site then shows only your path - alternative setups, the two endings you did not pick, and the gold lists follow your choices. Recommended picks come from the sourced money-max strategy.");
+    PLAN_GROUPS.forEach(function (g) {
+      out += '<div class="panel"><h3>' + esc(g.title) + "</h3>";
+      g.options.forEach(function (o) {
+        var checked = (cur[g.key] || g.rec) === o.value;
+        out += '<div class="row" style="border-bottom:none;"><div class="row-main">' +
+          '<input type="radio" name="plan-' + g.key + '" value="' + esc(o.value) + '"' + (checked ? " checked" : "") + ' class="row-check" style="border-radius:50%;" aria-label="' + esc(o.label) + '">' +
+          '<div class="row-body"><div class="row-name">' + esc(o.label) +
+          (o.value === g.rec ? ' <span class="chip is-100">recommended</span>' : "") + "</div>" +
+          '<div class="row-note">' + esc(o.desc) + "</div></div></div></div>";
+      });
+      out += "</div>";
+    });
+    out += '<div class="btn-row"><button class="btn" id="btn-plan-apply">Apply plan</button>' +
+      '<button class="btn btn-danger" id="btn-plan-clear">Clear plan (show all routes)</button></div>';
+    return out;
+  }
+
+  function applyPlan() {
+    var setup = {};
+    var incomplete = [];
+    PLAN_GROUPS.forEach(function (g) {
+      var sel = document.querySelector('input[name="plan-' + g.key + '"]:checked');
+      if (sel) setup[g.key] = sel.value; else incomplete.push(g.title);
+    });
+    if (incomplete.length) { toast("Choose an option for: " + incomplete.join(", ")); return; }
+    S.setSetup(setup);
+    toast("Plan applied - the site now shows only your route.");
+    setSection("dashboard");
+  }
+
   /* ---------- roadmap (editorial synthesis of the researched strategy) ---------- */
 
   var ROADMAP = [
@@ -68,8 +132,8 @@
       body: "Cheats disable achievements for the session they are used in, so keep this save clean. Turn autosave on and let the game save normally; keep one manual save slot you never overwrite as a safety net." },
     { when: "As soon as it unlocks", title: "Do The Hotel Assassination and invest everything",
       body: "It is the only Lester assassination the story requires (it unlocks after Fame or Shame). Before completing it, move every protagonist's cash per the Money & Assets table - on Enhanced the viable play is LCN-only, because BAWSAQ has been permanently offline." },
-    { when: "Story playthrough", title: "Play the 66-mission story checklist in order; invest nothing, buy nothing",
-      body: "Complete mission choices with the money-maximizing picks noted on each mission row (approaches, crew, kill/spare). Finish with The Third Way ending - all three protagonists survive and keep their cut. Before Planning the Big Score, unlock the best heist crew from random events: save Taliana Martinez fast in Crash Rescue and help the crooks in Getaway Driver (Packie McReary). Each mission row's Details lists the side content that unlocks right after it." },
+    { when: "Story playthrough", title: "Play your 66-mission story checklist in order; invest nothing, buy nothing",
+      body: "Complete mission choices with the money-maximizing picks noted on each mission row (approaches, crew, kill/spare). Finish with the ending your plan chose - The Third Way keeps all three protagonists alive and the full Big Score cut. Before Planning the Big Score, unlock the best heist crew from random events: save Taliana Martinez fast in Crash Rescue and help the crooks in Getaway Driver (Packie McReary). Each mission row's Details lists the side content that unlocks right after it." },
     { when: "After The Big Score", title: "Run the remaining four assassinations, then buy properties",
       body: "With tens of millions per character, complete Multi Target (the ~300% Redwood play is the biggest payout), Vice, Bus and Construction. Vice and Bus ride BAWSAQ stocks, so on Enhanced they pay nothing - do them for the checklist, not the money. Construction's Gold Coast and the LCN plays take each character past $2 billion. Then buy income properties - see Money & Assets." },
     { when: "Free roam", title: "Clear Strangers & Freaks, collectibles and the official misc list",
@@ -86,6 +150,7 @@
 
   var SECTIONS = {
     dashboard:    { title: "Dashboard",     nav: "Dashboard" },
+    setup:        { title: "Plan Your Run", nav: "Plan" },
     roadmap:      { title: "Roadmap",       nav: "Roadmap" },
     missions:     { title: "Story Missions", nav: "Story Missions", cat: "missions" },
     snf:          { title: "Strangers & Freaks", nav: "Strangers & Freaks", cat: "snf" },
@@ -99,9 +164,9 @@
   };
 
   var NAV_GROUPS = [
-    { label: "Overview", items: ["dashboard", "roadmap"] },
+    { label: "Overview", items: ["dashboard", "setup", "roadmap"] },
     { label: "Official 100%", items: ["missions", "snf", "hobbies", "events", "misc"] },
-    { label: "Beyond 100%", items: ["collectibles", "money", "achievements"] },
+    { label: "Beyond 100%", items: ["collectibles", "money", "achievements"], scope: "everything" },
     { label: "Reference", items: ["resources"] },
   ];
 
@@ -115,6 +180,15 @@
   function sectionHead(eyebrow, title, text) {
     return '<div class="section-head"><div class="eyebrow">' + esc(eyebrow) + "</div><h2>" + esc(title) + "</h2>" +
       (text ? "<p>" + text + "</p>" : "") + "</div>";
+  }
+
+  function routeSummary(setup) {
+    var jewel = { smart: "Smart", loud: "Loud" }[setup.jewel] || setup.jewel;
+    var merry = { offshore: "Offshore", cargobob: "Cargobob" }[setup.merryweather] || setup.merryweather;
+    var bureau = { firetruck: "Firetruck", rooftop: "Rooftop" }[setup.bureau] || setup.bureau;
+    var big = { obvious: "Obvious", subtle: "Subtle" }[setup.bigscore] || setup.bigscore;
+    var end = { "the-third-way": "The Third Way", "something-sensible": "Ending A", "the-times-come": "Ending B" }[setup.ending] || setup.ending;
+    return esc(jewel + " Jewel Store, " + merry + " Merryweather, " + bureau + " Bureau Raid, " + big + " Big Score, " + end + " ending");
   }
 
   /* ---------- row builders ---------- */
@@ -181,6 +255,9 @@
       "Everything tracked for a GTA V Enhanced story-mode completion run. The gold ring is the official 100% checklist; the panels below cover the beyond-100% extras.");
 
     var enhanced = d.resources && d.resources.enhanced;
+    if (!S.state().setup) {
+      out += '<div class="warn">' + ICON_WARN + '<div><p><strong>Plan your run first.</strong> Decide the ending, heist approaches and goal scope once on the <a class="ext" href="#setup">Plan page</a> - the site then hides every route you did not pick. No plan set: all routes are currently shown.</p></div></div>';
+    }
     if (enhanced && enhanced.cheats) {
       out += '<div class="warn">' + ICON_WARN + "<div><p><strong>Keep this save cheat-free.</strong> " +
         esc(enhanced.cheats) + "</p></div></div>";
@@ -209,14 +286,16 @@
     out += "</div></div>";
 
     var b = S.beyondStats();
-    out += '<div class="panel"><h3>Beyond 100%</h3><div class="cat-row">' +
-      '<div class="cat-top"><span class="cat-name">Collectible &amp; challenge sets</span><span class="cat-val" data-progress="collectibles" data-format="done-total"></span></div>' +
-      '<div class="bar"><div class="bar-fill" data-bar="collectibles"></div></div></div>' +
-      '<div class="cat-row"><div class="cat-top"><span class="cat-name">Money ladder (assassinations + properties)</span><span class="cat-val" data-progress="money" data-format="done-total"></span></div>' +
-      '<div class="bar"><div class="bar-fill" data-bar="money"></div></div></div>' +
-      '<div class="cat-row"><div class="cat-top"><span class="cat-name">Achievements</span><span class="cat-val" data-progress="achievements" data-format="done-total"></span></div>' +
-      '<div class="bar"><div class="bar-fill" data-bar="achievements"></div></div></div>' +
-      "</div>";
+    if ((S.state().setup || {}).goal !== "official") {
+      out += '<div class="panel"><h3>Beyond 100%</h3><div class="cat-row">' +
+        '<div class="cat-top"><span class="cat-name">Collectible &amp; challenge sets</span><span class="cat-val" data-progress="collectibles" data-format="done-total"></span></div>' +
+        '<div class="bar"><div class="bar-fill" data-bar="collectibles"></div></div></div>' +
+        '<div class="cat-row"><div class="cat-top"><span class="cat-name">Money ladder (assassinations + properties)</span><span class="cat-val" data-progress="money" data-format="done-total"></span></div>' +
+        '<div class="bar"><div class="bar-fill" data-bar="money"></div></div></div>' +
+        '<div class="cat-row"><div class="cat-top"><span class="cat-name">Achievements</span><span class="cat-val" data-progress="achievements" data-format="done-total"></span></div>' +
+        '<div class="bar"><div class="bar-fill" data-bar="achievements"></div></div></div>' +
+        "</div>";
+    }
 
     if (d.bawsaq) {
       out += '<div class="panel"><h3>Enhanced notes</h3><p class="panel-note">' + esc(d.bawsaq) + "</p>" +
@@ -242,8 +321,11 @@
   }
 
   function rRoadmap() {
-    var out = sectionHead("Overview", "Recommended Roadmap",
-      "The order of operations for a money-maximizing 100% run, synthesized from the strategy guides linked in Resources.");
+    var setup = S.state().setup || {};
+    var endName = { "the-third-way": "The Third Way (all three survive)", "something-sensible": "Ending A (Trevor dies)", "the-times-come": "Ending B (Michael dies)" }[setup.ending] || "The Third Way ending";
+    var out = sectionHead("Plan", "Recommended Roadmap",
+      "The order of operations for a money-maximizing run, synthesized from the strategy guides linked in Resources." +
+      (setup.ending ? " Your plan ends with " + esc(endName) + "." : ""));
     out += '<div class="steps">';
     ROADMAP.forEach(function (st) {
       out += '<div class="step"><div class="step-when">' + esc(st.when) + "</div><h3>" + esc(st.title) + "</h3><p>" + esc(st.body) + "</p></div>";
@@ -257,14 +339,20 @@
   function rMissions() {
     var d = S.data;
     if (!d.missions.length) return sectionHead("Official 100%", "Story Missions", "") + missingPanel("data/story.js");
+    var setup = S.state().setup;
     var out = sectionHead("Official 100%", "Story Missions",
-      "All main-story rows in flat wiki order (70 + 3 ending variants). Your playthrough covers 66 of them: one approach branch per heist, one ending. Rockstar's official figure is 69 missions; the difference is alternative heist setups, which are marked <em>alternative</em> and excluded from the checklist. Only one of the three endings is required.");
+      setup
+        ? "Your planned route: " + routeSummary(setup) + ". Only the missions on your path are shown."
+        : "All main-story rows in flat wiki order (70 + 3 ending variants). Your playthrough covers 66 of them: one approach branch per heist, one ending. Rockstar's official figure is 69 missions; the difference is alternative heist setups, which are marked <em>alternative</em> and excluded from the checklist. Only one of the three endings is required.");
     out += filterBar(["missions"]);
     var q = ui.query.toLowerCase();
     var acts = {};
     var endings = [];
     d.missions.forEach(function (m) {
-      if (!matches(q, [m.name, m.choiceNote, (m.note || "") + " " + (m.gold || []).join(" ")])) return;
+      if (m.choice !== "ending" && S.excludedBySetup(m)) return; // not on the planned route
+      if (m.choice === "ending" && setup && setup.ending && m.id !== setup.ending) return;
+      if (setup && m.briefing) return; // briefing noise once a route is chosen
+      if (!matches(q, [m.name, m.choiceNote, (m.note || "") + " " + (m.gold || []).join(" ") + " " + (m.unlocks || []).join(" ")])) return;
       if (ui.char !== "all" && (m.chars || []).indexOf(ui.char) === -1) return;
       var done = S.get("m." + m.id) > 0;
       if (ui.status === "open" && done) return;
@@ -281,8 +369,8 @@
       items.forEach(function (m) { out += missionRow(m); });
       out += "</div>";
     });
-    if (endings.length && (ui.char === "all" || endings.some(function (m) { return (m.chars || []).indexOf(ui.char) !== -1; }))) {
-      out += groupHead("The Endings - any one completes the story", "missions");
+    if (endings.length) {
+      out += groupHead(setup && setup.ending ? "The Ending" : "The Endings - any one completes the story", "missions");
       out += '<div class="rows">';
       endings.forEach(function (m) { out += missionRow(m); });
       out += "</div>";
@@ -725,7 +813,7 @@
     var cats = S.officialCategories();
     var rows = [];
     var order = [
-      { key: "missions", label: "Story Missions", hash: "#missions", ids: function () { return S.data.missions.filter(function (m) { return !m.ending; }).map(function (m) { return "m." + m.id; }); } },
+      { key: "missions", label: "Story Missions", hash: "#missions", ids: function () { return S.data.missions.filter(function (m) { return !m.ending && !m.briefing && !S.excludedBySetup(m); }).map(function (m) { return "m." + m.id; }); } },
       { key: "snf", label: "Strangers & Freaks", hash: "#snf", ids: function () {
         var ids = [];
         S.data.snf.forEach(function (s) { (s.missions || []).forEach(function (mm, i) { if (mm.required) ids.push("s." + s.id + "." + i); }); });
@@ -754,8 +842,10 @@
   /* ---------- nav & router ---------- */
 
   function renderNav() {
+    var goal = (S.state().setup || {}).goal;
     var html = "";
     NAV_GROUPS.forEach(function (g) {
+      if (g.scope && goal === "official") return;
       html += '<div class="nav-group"><div class="nav-label">' + esc(g.label) + '</div><nav class="nav" aria-label="' + esc(g.label) + '">';
       g.items.forEach(function (id) {
         var sec = SECTIONS[id];
@@ -774,7 +864,7 @@
 
   function render() {
     var view = byId("view");
-    var fn = { dashboard: rDashboard, roadmap: rRoadmap, missions: rMissions, snf: rSnf, hobbies: rHobbies,
+    var fn = { dashboard: rDashboard, setup: rSetup, roadmap: rRoadmap, missions: rMissions, snf: rSnf, hobbies: rHobbies,
       events: rEvents, misc: rMisc, collectibles: rCollectibles, money: rMoney, achievements: rAchievements, resources: rResources }[ui.section];
     view.innerHTML = fn();
     if (ui.section === "money") renderPropertyRows();
@@ -785,7 +875,8 @@
   }
 
   function setSection(id) {
-    if (!SECTIONS[id]) id = "dashboard";
+    var goal = (S.state().setup || {}).goal;
+    if (!SECTIONS[id] || (goal === "official" && ["collectibles", "money", "achievements"].indexOf(id) !== -1)) id = "dashboard";
     ui.section = id;
     ui.query = "";
     byId("q").value = "";
@@ -863,6 +954,13 @@
     if (t.hasAttribute("data-ach")) {
       ui.achGroup = t.getAttribute("data-ach");
       render(); return;
+    }
+    if (t.id === "btn-plan-apply") { applyPlan(); return; }
+    if (t.id === "btn-plan-clear") {
+      S.setSetup(null);
+      toast("Plan cleared - all routes shown.");
+      render();
+      return;
     }
     if (t.id === "btn-export") { S.exportState(); toast("Progress exported as JSON."); return; }
     if (t.id === "btn-import") { byId("file-import").click(); return; }
