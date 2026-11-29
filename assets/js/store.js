@@ -43,14 +43,15 @@
     emit();
   }
 
-  /* Mission rows excluded by the chosen route. Null setup = undecided = show all. */
+  /* Mission rows excluded by the chosen route. Null setup = undecided = show all.
+     Merryweather: the Minisub setup serves BOTH approaches (Offshore airlifts it with
+     the Cargobob), so only the Cargobob row is skippable (Freighter route). */
   function excludedBySetup(m) {
     var s = store.state.setup;
     if (!s) return false;
     if (s.jewel === "smart" && m.id === "carbine-rifles") return true;
     if (s.jewel === "loud" && (m.id === "bugstars-equipment" || m.id === "bz-gas-grenades")) return true;
-    if (s.merryweather === "offshore" && m.id === "cargobob") return true;
-    if (s.merryweather === "cargobob" && m.id === "minisub") return true;
+    if ((s.merryweather === "freighter" || s.merryweather === "cargobob") && m.id === "cargobob") return true;
     if (s.bigscore === "obvious" && (m.id === "stingers" || m.id === "gauntlet")) return true;
     if (s.bigscore === "subtle" && (m.id === "driller" || m.id === "sidetracked")) return true;
     return false;

@@ -73,9 +73,9 @@
       { value: "smart", label: "Smart", desc: "Recommended. Uses Bugstars Equipment + BZ Gas Grenades setups (2 missions)." },
       { value: "loud", label: "Loud", desc: "Uses the Carbine Rifles setup (1 mission). IGN calls it more dangerous for no extra reward." }
     ] },
-    { key: "merryweather", title: "Merryweather Heist approach", rec: "offshore", options: [
-      { value: "offshore", label: "Offshore", desc: "Recommended. Uses the Minisub setup." },
-      { value: "cargobob", label: "Cargobob", desc: "Uses the Cargobob setup. IGN lists no take difference." }
+    { key: "merryweather", title: "Merryweather Heist approach", rec: "freighter", options: [
+      { value: "freighter", label: "Freighter", desc: "Recommended - the simplest route: one setup mission (Minisub). The heist pays no cash either way; only the gold medal list differs." },
+      { value: "offshore", label: "Offshore", desc: "Two setup missions (Minisub plus the Cargobob that airlifts it). Zero cash either way; the Offshore gold list replaces the Freighter one." }
     ] },
     { key: "bureau", title: "Bureau Raid approach", rec: "firetruck", options: [
       { value: "firetruck", label: "Firetruck", desc: "Recommended. The verified gold objectives on the site are for this approach; the Rooftop route shares the same mission rows." },

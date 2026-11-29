@@ -525,8 +525,8 @@ window.GTAV.story = {
         "T"
       ],
       "act": 2,
-      "choice": null,
-      "choiceNote": null,
+      "choice": "approach",
+      "choiceNote": "This is where you pick the Merryweather approach: Freighter (one setup - the Minisub) or Offshore (two setups - the Cargobob airlifts the Minisub). No cash reward either way.",
       "gold": [
         "Mission Time - Complete within 20:00",
         "Employee of the Month - Complete without damaging the containers",
@@ -546,7 +546,7 @@ window.GTAV.story = {
       ],
       "act": 2,
       "choice": "approach",
-      "choiceNote": "Freighter-approach setup; skip it if you pick the Off-shore (Cargobob) route, which is the easier 100% path.",
+      "choiceNote": "Setup mission for BOTH Merryweather approaches - the Offshore route airlifts the Minisub with the Cargobob, so you play it either way.",
       "gold": [
         "Mission Time - Complete within 8:30",
         "No Boarding - Steal the submersible without boarding the boat"
@@ -564,11 +564,11 @@ window.GTAV.story = {
       ],
       "act": 2,
       "choice": "approach",
-      "choiceNote": "Off-shore-approach setup - the recommended route, since it needs only one quick Fort Zancudo theft.",
+      "choiceNote": "Offshore-approach setup only - skipped when you pick the recommended Freighter route.",
       "gold": [
         "Mission Time - Complete within 5:30"
       ],
-      "note": "Alternative approach setup for the Merryweather Heist (Cargobob plan) - skipped on the recommended Offshore path.",
+      "note": "Offshore-only Merryweather setup (the Cargobob airlifts the Minisub to open water) - skipped on the recommended Freighter path.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Cargobob",
       "wiki": "https://gta.fandom.com/wiki/Cargobob_(mission)",
       "alt": true
@@ -584,14 +584,15 @@ window.GTAV.story = {
       ],
       "act": 2,
       "choice": "approach",
-      "choiceNote": "IGN lists no monetary take for this heist either way - pick Off-shore (Cargobob) for the shorter, easier setup.",
+      "choiceNote": "Freighter for the simplest route (one setup mission); Offshore needs the extra Cargobob airlift. No monetary take for this heist either way - it pays no cash at all.",
       "gold": [
-        "Show No Mercenary - Eliminate all pursuing Merryweather enemies",
-        "Salvager - Find the container within 2:00",
-        "Mission Time - Complete within 14:30",
-        "Weathering The Storm - Escape the pursuing Merryweather enemies in less than 4:00"
+        "Headshots",
+        "Accuracy",
+        "Ninja",
+        "No Alarms",
+        "Container Hunter"
       ],
-      "note": "Gold shown for the Off-shore approach; Freighter variant: https://www.ign.com/wikis/grand-theft-auto-5/The_Merryweather_Heist_(Freighter)",
+      "note": "Gold medals shown are the Freighter approach's (thresholds on the wiki page); the Offshore approach swaps in Show No Mercenary, Salvager (container within 2:00), Mission Time (within 14:30) and Weathering The Storm. Freighter variant IGN page: https://www.ign.com/wikis/grand-theft-auto-5/The_Merryweather_Heist_(Freighter)",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/The_Merryweather_Heist_(Off-shore)",
       "wiki": "https://gta.fandom.com/wiki/The_Merryweather_Heist",
       "unlocks": [
