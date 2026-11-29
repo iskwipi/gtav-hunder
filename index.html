@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Personal 100% completion tracker for GTA V Enhanced (PC): story missions, Strangers & Freaks, hobbies, random events, misc objectives, collectibles, money strategy and achievements.">
+<title>GTA V Enhanced Tracker</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b1d21'/%3E%3Ctext x='16' y='23' font-family='Arial Narrow, sans-serif' font-size='19' font-weight='700' fill='%23e0a94e' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">V</div>
+      <div>
+        <div class="brand-name">Enhanced Tracker</div>
+        <div class="brand-sub">GTA V &middot; 100% Run</div>
+      </div>
+    </div>
+    <div id="side-nav"></div>
+  </aside>
+  <main class="main" id="main-content" tabindex="-1">
+    <header class="topbar">
+      <h1 id="view-title">Dashboard</h1>
+      <div class="search">
+        <span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.4"/><path d="m10.5 10.5 3 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+        <input id="q" type="search" placeholder="Search this list" aria-label="Search current list">
+      </div>
+      <div class="overall-chip" title="Official 100% checklist progress"><small>100%</small><span data-progress="official" data-format="pct">0%</span></div>
+    </header>
+    <div id="view" class="view" aria-live="polite"></div>
+    <footer class="foot">
+      <span>GTA V Enhanced (PC) story-mode completion tracker. Fan-made checklist; all game content belongs to Rockstar Games.</span>
+      <span>Guide sources linked in <a class="ext" href="#resources">Resources</a>.</span>
+    </footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<noscript><div style="padding:24px;font-family:sans-serif;">This tracker needs JavaScript to render the checklist and save your progress.</noscript>
+
+<script src="data/story.js"></script>
+<script src="data/snf.js"></script>
+<script src="data/tracker.js"></script>
+<script src="data/collectibles.js"></script>
+<script src="data/achievements.js"></script>
+<script src="data/money.js"></script>
+<script src="data/resources.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
