@@ -24,6 +24,7 @@
     collectibles: (T.collectibles && T.collectibles.groups) || [],
     achievements: (T.achievements && T.achievements.items) || [],
     assassinations: (T.money && T.money.assassinations) || [],
+    storyStocks: (T.money && T.money.storyStocks) || [],
     properties: (T.money && T.money.properties) || [],
     moneyRules: (T.money && T.money.rules) || [],
     bawsaq: (T.money && T.money._meta && T.money._meta.bawsaqStatus) || null,
@@ -508,6 +509,18 @@
       out += "</ul></div>";
     }
     var q = ui.query.toLowerCase();
+    if (d.storyStocks.length) {
+      out += groupHead("Story-driven stock moves", "money:storyStocks");
+      out += '<div class="rows">';
+      d.storyStocks.forEach(function (ss) {
+        if (!matches(q, [ss.label, ss.buy, ss.sell, ss.tip])) return;
+        var det = '<div class="row-detail"><div class="dt-title">Play</div><ul>' +
+          "<li>" + esc(ss.buy) + "</li><li>" + esc(ss.sell) + " (" + esc(ss.ret) + ")</li></ul></div>";
+        if (ss.tip) det += '<div class="row-detail"><div class="dt-title">Tip</div><ul><li>' + esc(ss.tip) + "</li></ul></div>";
+        out += checkRow({ id: "ss." + ss.id, name: ss.label, note: esc(ss.ret), detailHtml: det });
+      });
+      out += "</div>";
+    }
     if (d.assassinations.length) {
       out += groupHead("Lester's assassinations", "money:assassinations");
       out += '<div class="rows">';
@@ -661,6 +674,7 @@
       var ids = [];
       if (m[1] === "money") {
         ids = (m[2] === "assassinations" ? d.assassinations.map(function (a) { return "mo." + a.id; })
+          : m[2] === "storyStocks" ? d.storyStocks.map(function (s) { return "ss." + s.id; })
           : d.properties.map(function (p) { return "p." + p.id; }));
       } else {
         ids = d.achievements.filter(function (a) { return a.group === m[2]; }).map(function (a) { return "a." + a.id; });

@@ -63,7 +63,7 @@ window.GTAV.snf = {
         { name: "Paparazzo", required: false },
         { name: "Paparazzo - The Sex Tape", required: true },
         { name: "Paparazzo - The Partnership", required: true },
-        { name: "Paparazzo - The Meltdown", required: true },
+        { name: "Paparazzo - The Meltdown", required: true, note: "No formal reward; Mitchell's unique pink Cognoscenti Cabrio (plate P0PPYM15) can be stolen right after she is arrested and kept in a garage." },
         { name: "Paparazzo - The Highness", required: false },
         { name: "Paparazzo - Reality Check", required: true }
       ]
@@ -74,7 +74,7 @@ window.GTAV.snf = {
       contact: "Joe and Josef",
       char: "T",
       required: false,
-      note: "Trevor only. The Civil Border Patrol unlocks after Minor Turbulence; the rest chain sequentially.",
+      note: "Trevor only. The Civil Border Patrol unlocks after Minor Turbulence; the rest chain sequentially. After the mariachi chase in An American Welcome, the unique Tornado with band equipment can be stored.",
       wiki: "https://gta.fandom.com/wiki/Strangers_and_Freaks",
       missions: [
         { name: "The Civil Border Patrol", required: false },
@@ -128,7 +128,7 @@ window.GTAV.snf = {
       contact: "Cris Formage",
       char: "M",
       required: false,
-      note: "Michael only. Started via the Epsilon website evaluation after Complications; requires $500 (Accepting), $5,000 (Assuming), $10,000 (Bearing) donations and wearing the Epsilon robes for 10 cumulative days; Unknowing the Truth requires the robes and $50,000 on hand. Completing Unknowing the Truth awards the Kifflom! achievement (30G: \"Complete your path to enlightenment... or not.\") and spawns the Epsilon Tracts collectibles. Not required for 100%.",
+      note: "Michael only. Started via the Epsilon website evaluation after Complications; requires $500 (Accepting), $5,000 (Assuming), $10,000 (Bearing) donations and wearing the Epsilon robes for 10 cumulative days; Unknowing the Truth requires the robes and $50,000 on hand. Betraying the cult in Unknowing the Truth (options 3 or 4) lets Michael keep the $2,100,000 carried in the Tailgater. Completing Unknowing the Truth awards the Kifflom! achievement (30G: \"Complete your path to enlightenment... or not.\") and spawns the Epsilon Tracts collectibles. Not required for 100%.",
       wiki: "https://gta.fandom.com/wiki/Unknowing_the_Truth",
       missions: [
         { name: "Seeking the Truth", required: false },
@@ -147,7 +147,7 @@ window.GTAV.snf = {
       contact: "Hao",
       char: "F",
       required: true,
-      note: "Franklin only. Shift Work unlocks after Pulling Favors.",
+      note: "Franklin only. Shift Work unlocks after Pulling Favors. Winning pays $200; Hao's modified Maibatsu Penumbra is obtainable only through a tow-truck glitch, not as a reward.",
       wiki: "https://gta.fandom.com/wiki/Strangers_and_Freaks",
       missions: [
         { name: "Shift Work", required: true }
@@ -188,7 +188,7 @@ window.GTAV.snf = {
       contact: "Maude Eccles",
       char: "T",
       required: false,
-      note: "Trevor only. Special Bonds unlocks after Mr. Philips; the four bounty hunts then arrive by email and are filed under Hobbies and Pastimes on Rockstar's own checklist. Capturing at least one target alive earns the Wanted: Alive or Alive achievement ($5,000 per kill, $10,000 per capture).",
+      note: "Trevor only. Special Bonds unlocks after Mr. Philips; the four bounty hunts then arrive by email and are filed under Hobbies and Pastimes on Rockstar's own checklist. Capturing at least one target alive earns the Wanted: Alive or Alive achievement; pays $5,000 per kill and $10,000 per alive capture - $40,000 for all four alive.",
       wiki: "https://gta.fandom.com/wiki/Maude_Eccles",
       missions: [
         { name: "Special Bonds", required: false },

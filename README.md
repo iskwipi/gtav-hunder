@@ -44,7 +44,7 @@ A local server is preferred so localStorage persists under a stable origin. The 
 | `data/tracker.js` | hobbies (42 required of 61), random events (33 types + 3 Enhanced exclusives), 16 miscellaneous objectives |
 | `data/collectibles.js` | 12 sets with unlock chains and guide links |
 | `data/achievements.js` | all 77 Enhanced PC achievements (Steam schema), 6 flagged missable |
-| `data/money.js` | 5 assassination stock plays, 23 properties, money rules, BAWSAQ status |
+| `data/money.js` | 5 assassination stock plays, 3 story-driven stock moves (Vangelico, FlyUS, AuguryInsurance), 23 properties, money rules, BAWSAQ status |
 | `data/resources.js` | Enhanced edition facts + 21 verified external links |
 
 Every data file carries a `_meta.sources` array listing the pages each fact was extracted from (GTA wiki, IGN, PowerPyx, Rockstar Support, Steam, and others), all fetched on 2026-11-29. Update counts or tips by editing the data file and reloading; no build step.
@@ -52,7 +52,10 @@ Every data file carries a `_meta.sources` array listing the pages each fact was 
 ## Researched verdicts baked into the data
 
 - **BAWSAQ is permanently offline** (down since ~2014; Enhanced removed it from Social Club entirely). The money ladder is LCN-only: the Hotel, Multi Target, and Construction plays pay out; the Vice and Bus assassinations yield no stock profit on Enhanced PC.
+- **Story missions move LCN stocks too**: Vangelico rebounds ~42.57% after Minor Turbulence (buy the post-Jewel Store dip), FlyUS rebounds ~100% after Meltdown (buy the post-Legal Trouble dip), and AuguryInsurance rises ~101.49% after The Third Way (invest all three protagonists before the finale).
 - **The Big Score, Obvious approach** pays the maximum (~$41.66M vs ~$35.56M per protagonist) with Taliana Martinez + Karim Denz driving and cheap gunmen.
+- **Heist crew from random events**: help the crooks in Getaway Driver to unlock Packie McReary (gunman); save the driver fast in Crash Rescue to unlock Taliana Martinez (driver).
+- **Epsilon strand nets ~$2.1M** by betraying the cult at Unknowing the Truth; Maude's four bail bounties pay $40,000 if all are captured alive.
 - **Cheats only temporarily disable achievements** (Rockstar Support: reload a save or restart to re-enable).
 - **Enhanced-only content does not count toward 100%**: peyote plants, monkey mosaics, murder mystery, wildlife photography, stock car races are tracked under Beyond 100%.
 

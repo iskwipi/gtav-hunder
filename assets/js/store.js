@@ -143,6 +143,9 @@
     (d.assassinations || []).forEach(function (as) {
       addItem({ id: "mo." + as.id, type: "assassination", name: as.mission, count: 1 });
     });
+    (d.storyStocks || []).forEach(function (ss) {
+      addItem({ id: "ss." + ss.id, type: "money", name: ss.label, count: 1 });
+    });
     (d.properties || []).forEach(function (p) {
       addItem({ id: "p." + p.id, type: "property", name: p.name, count: 1,
                 char: p.char || null, price: p.price || null, income: p.income || null,
@@ -252,6 +255,7 @@
     var colIds = (d.collectibles || []).map(function (c) { return "c." + c.id; });
     var achIds = (d.achievements || []).map(function (a) { return "a." + a.id; });
     var moneyIds = (d.assassinations || []).map(function (a) { return "mo." + a.id; })
+      .concat((d.storyStocks || []).map(function (s) { return "ss." + s.id; }))
       .concat((d.properties || []).map(function (p) { return "p." + p.id; }));
     var golds = 0, goldPossible = 0;
     (d.missions || []).forEach(function (m) {

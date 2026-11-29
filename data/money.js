@@ -13,7 +13,11 @@ window.GTAV.money = {
       "https://gta.fandom.com/wiki/Bawsaq.com",
       "https://gtaforums.com/topic/995991-is-it-now-impossible-to-use-the-bawsaq",
       "https://www.nexusmods.com/gta5/mods/2750",
-      "https://gaming.stackexchange.com/questions/132169/does-replaying-an-assassination-still-affect-stocks"
+      "https://gaming.stackexchange.com/questions/132169/does-replaying-an-assassination-still-affect-stocks",
+      "https://gta.fandom.com/wiki/Vangelico",
+      "https://gta.fandom.com/wiki/FlyUS",
+      "https://gta.fandom.com/wiki/Augury_Insurance",
+      "https://gta.fandom.com/wiki/Unknowing_the_Truth"
     ]
   },
   rules: [
@@ -27,7 +31,35 @@ window.GTAV.money = {
     "Replaying an assassination from the pause menu does not re-trigger its stock swing on your save, so the stock ladder is one-shot per playthrough.",
     "Assassination income tops out near the 32-bit integer limit ($2,147,483,648 max income per the wiki), and each character can hold over $2.1 billion after the Construction Assassination.",
     "Do not spend during the assassination ladder since every unspent dollar compounds through the five missions.",
-    "Buy at least five properties for 100% completion; the cheap break-even leaders are Smoke on the Water (~22 weeks) and the $30,000 garages, while the $150,000,000 Golf Club (568-week break-even) is only affordable after The Big Score."
+    "Buy at least five properties for 100% completion; the cheap break-even leaders are Smoke on the Water (~22 weeks) and the $30,000 garages, while the $150,000,000 Golf Club (568-week break-even) is only affordable after The Big Score.",
+    "Michael's Epsilon strand nets ~$2,100,000: donations total $15,500 plus a $50,000 final payment, and betraying the cult at Unknowing the Truth (options 3 or 4) lets Michael keep the $2,100,000 in the Tailgater.",
+    "Invest all three protagonists in AuguryInsurance right before starting The Third Way ending - it rises ~101.49% afterward."
+  ],
+  storyStocks: [
+    {
+      id: "vangelico",
+      label: "Vangelico (VAG, LCN)",
+      buy: "all cash on all protagonists immediately after completing The Jewel Store Job - the stock plummets after the robbery",
+      sell: "after completing Minor Turbulence, which triggers the partial rebound",
+      ret: "~42.57% rebound",
+      tip: "The wiki gives no percentage for the initial drop, only the rebound; buy the dip and sell after the recovery."
+    },
+    {
+      id: "flyus",
+      label: "FlyUS (FLU, LCN)",
+      buy: "all cash after completing Legal Trouble, which drops FlyUS ~50.2% after Molly's destructive episode at Los Santos International",
+      sell: "after completing Meltdown - the stock more than recovers",
+      ret: "~100%",
+      tip: null
+    },
+    {
+      id: "auguryinsurance",
+      label: "AuguryInsurance (AUG, LCN)",
+      buy: "all cash on all three protagonists right before starting The Third Way ending (the final mission)",
+      sell: "after completing The Third Way - the gold bullion theft disrupts financial markets and AUG rises",
+      ret: "~101.49%",
+      tip: "One-shot: replays do not re-trigger the move, and this only applies to the Option C ending."
+    }
   ],
   assassinations: [
     {
