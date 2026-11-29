@@ -748,7 +748,7 @@ window.GTAV.story = {
       "choice": null,
       "choiceNote": null,
       "gold": [
-        "Mission Time — complete within 03:00",
+        "Time — complete within 03:00",
         "Not A Scratch — deliver the Tow Truck with no damage",
         "Truckin' — reach top speed in the tow truck"
       ],
@@ -1030,7 +1030,7 @@ window.GTAV.story = {
         "Stunner — stun 8 enemies with the stun gun",
         "Headshots — kill 15 enemies with headshots",
         "Accuracy — finish with at least 70% accuracy",
-        "Time — complete within 13:30"
+        "Mission Time — complete within 13:30"
       ],
       "note": "Trevor flies the stolen container home and returns Patricia Madrazo.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Monkey_Business",
@@ -1053,7 +1053,7 @@ window.GTAV.story = {
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Hang_Ten",
       "wiki": "https://gta.fandom.com/wiki/Hang_Ten",
       "unlocks": [
-        "The Vanilla Unicorn is granted to all three protagonists - the misc strip-club dance and friend activities become trivial from here."
+        "Trevor takes over the Vanilla Unicorn as his safehouse while Michael and Franklin receive club perks - the misc strip-club dance and friend activities become trivial from here."
       ]
     },
     {
@@ -1134,7 +1134,7 @@ window.GTAV.story = {
         "Switch Limiter — switch characters no more than 3 times",
         "Accuracy — finish with at least 70% accuracy",
         "Headshots — kill 10 enemies with headshots",
-        "Swift Race — rescue Michael within 03:30",
+        "Swift Rescue — rescue Michael within 03:30",
         "Sense of Direction — don't set a waypoint"
       ],
       "note": "Franklin rescues Michael from the Triads' Cypress Flats slaughterhouse.",
@@ -1228,9 +1228,9 @@ window.GTAV.story = {
         "Time — complete within 18:00",
         "Out of Breath — finish the escape with at least 40% oxygen",
         "You Missed a Spot — finish all mopping within 03:00",
-        "Abseller — rappel down the elevator shaft within 03:00"
+        "Abseiler — Abseil down the elevator shaft within 30 seconds"
       ],
-      "note": "FIB Building heist — golds above are the Firetruck approach; a gunman death is scripted there, so bring an experienced one.",
+      "note": "FIB Building heist — golds above are the Firetruck approach; a gunman dies there only if a weak gunman is chosen, so bring an experienced one. The Rooftop approach swaps in Time (within 19:00), No Innocents, Headshots (kill 20), Accuracy (at least 70%), Perfect Drop and Hacker (unlock within 45 seconds).",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/The_Bureau_Raid",
       "wiki": "https://gta.fandom.com/wiki/The_Bureau_Raid"
     },
@@ -1273,7 +1273,7 @@ window.GTAV.story = {
         "Headshots — kill 18 enemies with headshots",
         "Accuracy — finish with at least 70% accuracy",
         "Three Way — kill one enemy with each character",
-        "Mission Time — complete within 13:30"
+        "Time — complete within 13:30"
       ],
       "note": "The trio raids the Triads' farm near Paleto to rescue Lamar.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Lamar_Down",
@@ -1307,7 +1307,7 @@ window.GTAV.story = {
       "choice": null,
       "choiceNote": null,
       "gold": [
-        "Mission Time — complete within 05:30",
+        "Time — complete within 05:30",
         "Floor It — reach top speed in any car",
         "Clean Escape — lose the wanted level within 02:00",
         "News Hound — watch the Weazel News camera for 15 seconds"
@@ -1316,7 +1316,7 @@ window.GTAV.story = {
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Legal_Trouble",
       "wiki": "https://gta.fandom.com/wiki/Legal_Trouble",
       "unlocks": [
-        "FlyUS (FLU, LCN) drops ~50.2% after this mission - buy on all protagonists and sell after Meltdown."
+        "FlyUS (FUS, LCN) drops ~50.2% after this mission - buy on all protagonists and sell after Meltdown."
       ]
     },
     {
@@ -1330,7 +1330,7 @@ window.GTAV.story = {
       "choice": null,
       "choiceNote": null,
       "gold": [
-        "Mission Time — complete within 06:30",
+        "Time — complete within 06:30",
         "Pedal To The Metal — reach top speed in any vehicle",
         "Tier One Operator — kill 12 enemies with headshots",
         "Headshot Rescue — rescue Amanda and Tracey with a headshot"
@@ -1339,7 +1339,7 @@ window.GTAV.story = {
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Meltdown",
       "wiki": "https://gta.fandom.com/wiki/Meltdown_(GTA_V)",
       "unlocks": [
-        "Sell FlyUS here (~100%); the murder mystery's final letter can be read in Solomon's office at night after this mission."
+        "Sell FlyUS (FUS) here (~100%); the murder mystery's final letter can be read in Solomon's office at night after this mission."
       ]
     },
     {

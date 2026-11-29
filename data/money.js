@@ -46,7 +46,7 @@ window.GTAV.money = {
     },
     {
       id: "flyus",
-      label: "FlyUS (FLU, LCN)",
+      label: "FlyUS (FUS, LCN)",
       buy: "all cash after completing Legal Trouble, which drops FlyUS ~50.2% after Molly's destructive episode at Los Santos International",
       sell: "after completing Meltdown - the stock more than recovers",
       ret: "~100%",
