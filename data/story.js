@@ -2,6 +2,8 @@
 // Flat wiki order: 70 non-ending rows + 3 ending variants (one ending slot counts).
 // briefing rows (Blitz Play Intro) and alternative-approach setups are flagged and
 // excluded from the official per-save checklist (65 canonical missions + 1 ending = 66).
+// unlocks[] = side content that opens (or money moves) right after the mission, from
+// the wiki's Rewards columns and verified company/event pages.
 window.GTAV = window.GTAV || {};
 window.GTAV.story = {
   "_meta": {
@@ -51,7 +53,10 @@ window.GTAV.story = {
       ],
       "note": null,
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Franklin_and_Lamar",
-      "wiki": "https://gta.fandom.com/wiki/Franklin_and_Lamar"
+      "wiki": "https://gta.fandom.com/wiki/Franklin_and_Lamar",
+      "unlocks": [
+        "Franklin becomes playable; Ammu-Nation, Los Santos Customs, barbers, cinemas, the strip club, stunt jumps, taxi fares, the stock markets and Monkey Mosaics (Enhanced) unlock."
+      ]
     },
     {
       "id": "repossession",
@@ -71,7 +76,10 @@ window.GTAV.story = {
       ],
       "note": null,
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Repossession",
-      "wiki": "https://gta.fandom.com/wiki/Repossession"
+      "wiki": "https://gta.fandom.com/wiki/Repossession",
+      "unlocks": [
+        "Letter Scraps become collectible and Monkey Mosaics are properly introduced; Lamar becomes available for friend activities."
+      ]
     },
     {
       "id": "complications",
@@ -91,7 +99,10 @@ window.GTAV.story = {
       ],
       "note": null,
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Complications",
-      "wiki": "https://gta.fandom.com/wiki/Complications"
+      "wiki": "https://gta.fandom.com/wiki/Complications",
+      "unlocks": [
+        "Michael becomes playable; golf, tennis and cinemas unlock; the Epsilon Program website evaluation opens afterwards."
+      ]
     },
     {
       "id": "father-son",
@@ -110,7 +121,10 @@ window.GTAV.story = {
       ],
       "note": null,
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Father_Son",
-      "wiki": "https://gta.fandom.com/wiki/Father/Son"
+      "wiki": "https://gta.fandom.com/wiki/Father/Son",
+      "unlocks": [
+        "Vehicle-storage properties (garages, helipads, marina slips) become purchasable - the $30,000 garages are the cheapest route through the misc 5-properties task."
+      ]
     },
     {
       "id": "marriage-counseling",
@@ -206,7 +220,10 @@ window.GTAV.story = {
       ],
       "note": null,
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Friend_Request",
-      "wiki": "https://gta.fandom.com/wiki/Friend_Request"
+      "wiki": "https://gta.fandom.com/wiki/Friend_Request",
+      "unlocks": [
+        "Rickie Lukens becomes hirable as a heist hacker - the cheapest pick for the crew cuts."
+      ]
     },
     {
       "id": "casing-the-jewel-store",
@@ -224,7 +241,10 @@ window.GTAV.story = {
       ],
       "note": null,
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Casing_the_Jewel_Store",
-      "wiki": "https://gta.fandom.com/wiki/Casing_the_Jewel_Store"
+      "wiki": "https://gta.fandom.com/wiki/Casing_the_Jewel_Store",
+      "unlocks": [
+        "First heist crew selection: a cheap crew keeps the largest cut; Packie McReary is the skilled gunman alternative if unlocked from the Getaway Driver event."
+      ]
     },
     {
       "id": "carbine-rifles",
@@ -296,7 +316,10 @@ window.GTAV.story = {
       ],
       "note": "Gold shown for the recommended Smart approach; the Loud version additionally requires Mission Time within 10:30.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/The_Jewel_Store_Job_-_Smart",
-      "wiki": "https://gta.fandom.com/wiki/The_Jewel_Store_Job"
+      "wiki": "https://gta.fandom.com/wiki/The_Jewel_Store_Job",
+      "unlocks": [
+        "Vangelico (VAG, LCN) plummets after this robbery - buy the dip on all protagonists and sell after Minor Turbulence (~42.57% rebound)."
+      ]
     },
     {
       "id": "mr-philips",
@@ -319,7 +342,10 @@ window.GTAV.story = {
       ],
       "note": "Opens briefly as Michael or Franklin before switching to Trevor; newer versions do not allow shooting Ashley.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Mr._Philips",
-      "wiki": "https://gta.fandom.com/wiki/Mr._Philips"
+      "wiki": "https://gta.fandom.com/wiki/Mr._Philips",
+      "unlocks": [
+        "Trevor becomes playable; Maude's bail-bond strand and the five Rampages unlock afterwards."
+      ]
     },
     {
       "id": "nervous-ron",
@@ -340,7 +366,10 @@ window.GTAV.story = {
       ],
       "note": null,
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Nervous_Ron",
-      "wiki": "https://gta.fandom.com/wiki/Nervous_Ron"
+      "wiki": "https://gta.fandom.com/wiki/Nervous_Ron",
+      "unlocks": [
+        "Sandy Shores Airfield is granted to Trevor free; property purchasing unlocks; the Sea Plane event (Dodo) becomes available."
+      ]
     },
     {
       "id": "trevor-philips-industries",
@@ -421,7 +450,10 @@ window.GTAV.story = {
       ],
       "note": null,
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Fame_or_Shame",
-      "wiki": "https://gta.fandom.com/wiki/Fame_or_Shame_(mission)"
+      "wiki": "https://gta.fandom.com/wiki/Fame_or_Shame_(mission)",
+      "unlocks": [
+        "The Hotel Assassination unlocks - play it next and invest every protagonist's cash first (see Money & Assets)."
+      ]
     },
     {
       "id": "dead-man-walking",
@@ -563,7 +595,10 @@ window.GTAV.story = {
       ],
       "note": "Gold shown for the Off-shore approach; Freighter variant: https://www.ign.com/wikis/grand-theft-auto-5/The_Merryweather_Heist_(Freighter)",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/The_Merryweather_Heist_(Off-shore)",
-      "wiki": "https://gta.fandom.com/wiki/The_Merryweather_Heist"
+      "wiki": "https://gta.fandom.com/wiki/The_Merryweather_Heist",
+      "unlocks": [
+        "The Sonar Collections Dock ($250,000, Michael) becomes purchasable - owning it unlocks the 30 Nuclear Waste barrels."
+      ]
     },
     {
       "id": "did-somebody-say-yoga",
@@ -742,7 +777,10 @@ window.GTAV.story = {
       ],
       "note": "Fixed-approach FIB ambush of a security van — no heist choice to make.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Blitz_Play",
-      "wiki": "https://gta.fandom.com/wiki/Blitz_Play"
+      "wiki": "https://gta.fandom.com/wiki/Blitz_Play",
+      "unlocks": [
+        "Abigail's Death at Sea strand can begin once the Sonar Collections Dock is owned (purchasable after The Merryweather Heist)."
+      ]
     },
     {
       "id": "i-fought-the-law",
@@ -765,7 +803,10 @@ window.GTAV.story = {
       ],
       "note": "Devin Weston's car-steal race; unlocks the optional Vice Assassination.",
       "ign": null,
-      "wiki": "https://gta.fandom.com/wiki/I_Fought_the_Law..."
+      "wiki": "https://gta.fandom.com/wiki/I_Fought_the_Law...",
+      "unlocks": [
+        "Unlocks the optional Vice Assassination - on Enhanced PC it pays no stock profit, so run it for the checklist only."
+      ]
     },
     {
       "id": "eye-in-the-sky",
@@ -865,7 +906,10 @@ window.GTAV.story = {
       ],
       "note": "Trevor steals a Merryweather cargo plane and parachutes out before it is shot down.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Minor_Turbulence",
-      "wiki": "https://gta.fandom.com/wiki/Minor_Turbulence"
+      "wiki": "https://gta.fandom.com/wiki/Minor_Turbulence",
+      "unlocks": [
+        "Sell the Vangelico dip here (~42.57% rebound); Dom's Risk Assessment and the Civil Border Patrol strand unlock afterwards."
+      ]
     },
     {
       "id": "paleto-score-setup",
@@ -884,7 +928,10 @@ window.GTAV.story = {
       ],
       "note": "Lester plans the Paleto Bay bank job at Trevor's lab.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Paleto_Score_Setup",
-      "wiki": "https://gta.fandom.com/wiki/Paleto_Score_Setup"
+      "wiki": "https://gta.fandom.com/wiki/Paleto_Score_Setup",
+      "unlocks": [
+        "Heist crew selection for The Paleto Score - cheap crew works; Packie McReary is available if unlocked from his event."
+      ]
     },
     {
       "id": "military-hardware",
@@ -1005,7 +1052,10 @@ window.GTAV.story = {
       ],
       "note": "Ends with Trevor taking over the Vanilla Unicorn strip club.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Hang_Ten",
-      "wiki": "https://gta.fandom.com/wiki/Hang_Ten"
+      "wiki": "https://gta.fandom.com/wiki/Hang_Ten",
+      "unlocks": [
+        "The Vanilla Unicorn is granted to all three protagonists - the misc strip-club dance and friend activities become trivial from here."
+      ]
     },
     {
       "id": "surveying-the-score",
@@ -1203,7 +1253,10 @@ window.GTAV.story = {
       ],
       "note": "Dave Norton's Kortz Center meeting turns into an ambush; escape with Trevor.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/The_Wrap_Up",
-      "wiki": "https://gta.fandom.com/wiki/The_Wrap_Up"
+      "wiki": "https://gta.fandom.com/wiki/The_Wrap_Up",
+      "unlocks": [
+        "During the getaway after the last wave, off-road Mesas, a Carbonizzare, a Dominator and a Vacca can be stolen and kept (destroy the Buzzard first)."
+      ]
     },
     {
       "id": "lamar-down",
@@ -1262,7 +1315,10 @@ window.GTAV.story = {
       ],
       "note": "Michael recovers Devin Weston's stolen film for Solomon and escapes by private jet.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Legal_Trouble",
-      "wiki": "https://gta.fandom.com/wiki/Legal_Trouble"
+      "wiki": "https://gta.fandom.com/wiki/Legal_Trouble",
+      "unlocks": [
+        "FlyUS (FLU, LCN) drops ~50.2% after this mission - buy on all protagonists and sell after Meltdown."
+      ]
     },
     {
       "id": "meltdown",
@@ -1282,7 +1338,10 @@ window.GTAV.story = {
       ],
       "note": "Buy the Tuxedo at the Rockford Hills Ponsonbys before starting; Merryweather attacks the premiere.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Meltdown",
-      "wiki": "https://gta.fandom.com/wiki/Meltdown_(GTA_V)"
+      "wiki": "https://gta.fandom.com/wiki/Meltdown_(GTA_V)",
+      "unlocks": [
+        "Sell FlyUS here (~100%); the murder mystery's final letter can be read in Solomon's office at night after this mission."
+      ]
     },
     {
       "id": "planning-the-big-score",
@@ -1299,7 +1358,10 @@ window.GTAV.story = {
       "gold": [],
       "note": "Lester's planning meeting at the Vanilla Unicorn — locks the heist approach and crew.",
       "ign": null,
-      "wiki": "https://gta.fandom.com/wiki/Planning_the_Big_Score"
+      "wiki": "https://gta.fandom.com/wiki/Planning_the_Big_Score",
+      "unlocks": [
+        "Before this meeting, unlock Taliana Martinez (save her fast in the Crash Rescue event) and Packie McReary (help the crooks in Getaway Driver) - the Obvious approach with Taliana driving and Karim second pays ~$41.66M per protagonist."
+      ]
     },
     {
       "id": "stingers",
@@ -1420,7 +1482,10 @@ window.GTAV.story = {
       ],
       "note": "Chosen by phone option A after The Big Score; non-canon.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Something_Sensible",
-      "wiki": "https://gta.fandom.com/wiki/Something_Sensible"
+      "wiki": "https://gta.fandom.com/wiki/Something_Sensible",
+      "unlocks": [
+        "Permanently removes Trevor from the save - his strand, properties and collectibles become unreachable on this file."
+      ]
     },
     {
       "id": "the-times-come",
@@ -1437,7 +1502,10 @@ window.GTAV.story = {
       ],
       "note": "Chosen by phone option B after The Big Score; non-canon.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/The_Time%27s_Come",
-      "wiki": "https://gta.fandom.com/wiki/The_Time%27s_Come"
+      "wiki": "https://gta.fandom.com/wiki/The_Time%27s_Come",
+      "unlocks": [
+        "Permanently removes Michael from the save - his strand, properties and collectibles become unreachable on this file."
+      ]
     },
     {
       "id": "the-third-way",
@@ -1461,7 +1529,10 @@ window.GTAV.story = {
       ],
       "note": "Ties up Cheng, Stretch, Haines and Devin; unlocks the Gusenberg Sweeper (Enhanced).",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/The_Third_Way",
-      "wiki": "https://gta.fandom.com/wiki/The_Third_Way"
+      "wiki": "https://gta.fandom.com/wiki/The_Third_Way",
+      "unlocks": [
+        "AuguryInsurance (AUG, LCN) rises ~101.49% after this ending - have all three protagonists fully invested beforehand; 100% completion then unlocks The Last One, the golden peyote chain and the UFOs."
+      ]
     }
   ]
 };

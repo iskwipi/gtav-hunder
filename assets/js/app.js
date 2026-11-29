@@ -68,8 +68,8 @@
       body: "Cheats disable achievements for the session they are used in, so keep this save clean. Turn autosave on and let the game save normally; keep one manual save slot you never overwrite as a safety net." },
     { when: "As soon as it unlocks", title: "Do The Hotel Assassination and invest everything",
       body: "It is the only Lester assassination the story requires (it unlocks after Fame or Shame). Before completing it, move every protagonist's cash per the Money & Assets table - on Enhanced the viable play is LCN-only, because BAWSAQ has been permanently offline." },
-    { when: "Story playthrough", title: "Play the 69 story missions in order; invest nothing, buy nothing",
-      body: "Complete mission choices with the money-maximizing picks noted on each mission row (approaches, crew, kill/spare). Finish with The Third Way ending - all three protagonists survive and keep their cut. Ignore collectibles and side content for now; everything is still available after the credits." },
+    { when: "Story playthrough", title: "Play the 66-mission story checklist in order; invest nothing, buy nothing",
+      body: "Complete mission choices with the money-maximizing picks noted on each mission row (approaches, crew, kill/spare). Finish with The Third Way ending - all three protagonists survive and keep their cut. Before Planning the Big Score, unlock the best heist crew from random events: save Taliana Martinez fast in Crash Rescue and help the crooks in Getaway Driver (Packie McReary). Each mission row's Details lists the side content that unlocks right after it." },
     { when: "After The Big Score", title: "Run the remaining four assassinations, then buy properties",
       body: "With tens of millions per character, complete Multi Target (the ~300% Redwood play is the biggest payout), Vice, Bus and Construction. Vice and Bus ride BAWSAQ stocks, so on Enhanced they pay nothing - do them for the checklist, not the money. Construction's Gold Coast and the LCN plays take each character past $2 billion. Then buy income properties - see Money & Assets." },
     { when: "Free roam", title: "Clear Strangers & Freaks, collectibles and the official misc list",
@@ -301,8 +301,13 @@
     if (m.alt) chips.push({ text: "alternative approach", cls: "is-choice" });
 
     var det = "";
-    if ((m.gold && m.gold.length) || m.choiceNote || m.note) {
+    if ((m.unlocks && m.unlocks.length) || (m.gold && m.gold.length) || m.choiceNote || m.note) {
       det = '<details class="row-detail"><summary style="cursor:pointer;color:var(--muted);font-size:13px;">Details</summary>';
+      if (m.unlocks && m.unlocks.length) {
+        det += '<div class="dt-title">Side content unlocked / do before</div><ul>';
+        m.unlocks.forEach(function (u) { det += "<li>" + esc(u) + "</li>"; });
+        det += "</ul>";
+      }
       if (m.gold && m.gold.length) {
         det += '<div class="dt-title">Gold medal objectives</div><ul>';
         m.gold.forEach(function (g) { det += "<li>" + esc(g) + "</li>"; });
