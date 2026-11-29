@@ -314,7 +314,7 @@ window.GTAV.story = {
         "Protege Protected - Protect Franklin during the LS River chase",
         "Clean Sweep - Steal the jewelry from all 20 glass cabinets"
       ],
-      "note": "Gold shown for the recommended Smart approach; the Loud version additionally requires Mission Time within 10:30.",
+      "note": "Gold medals (Quick Grab, Protege Protected, Clean Sweep) apply to both approaches per the wiki; the Mission Time within 10:30 target on this row is IGN walkthrough guidance, not a medal.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/The_Jewel_Store_Job_-_Smart",
       "wiki": "https://gta.fandom.com/wiki/The_Jewel_Store_Job",
       "unlocks": [
@@ -326,8 +326,6 @@ window.GTAV.story = {
       "n": 16,
       "name": "Mr. Philips",
       "chars": [
-        "M",
-        "F",
         "T"
       ],
       "act": 1,
@@ -340,7 +338,7 @@ window.GTAV.story = {
         "Trailer Trashed - Cause $5000 damage to Ortega's trailer",
         "Lost and Damned - Kill Terry and Clay during the chase"
       ],
-      "note": "Opens briefly as Michael or Franklin before switching to Trevor; newer versions do not allow shooting Ashley.",
+      "note": "Michael and Franklin appear in the opening cutscene only - the mission is played as Trevor; newer versions do not allow shooting Ashley.",
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/Mr._Philips",
       "wiki": "https://gta.fandom.com/wiki/Mr._Philips",
       "unlocks": [
@@ -597,7 +595,7 @@ window.GTAV.story = {
       "ign": "https://www.ign.com/wikis/grand-theft-auto-5/The_Merryweather_Heist_(Off-shore)",
       "wiki": "https://gta.fandom.com/wiki/The_Merryweather_Heist",
       "unlocks": [
-        "The Sonar Collections Dock ($250,000, Michael) becomes purchasable - owning it unlocks the 30 Nuclear Waste barrels."
+        "The Sonar Collections Dock ($250,000, any protagonist) becomes purchasable - owning it unlocks the 30 Nuclear Waste barrels."
       ]
     },
     {

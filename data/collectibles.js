@@ -110,7 +110,7 @@ window.GTAV.collectibles = {
       char: "M",
       counts100: false,
       counts100Note: null,
-      unlock: "Two Noir filters for Snapmatic (usable as photo filters or a gameplay overlay) + Isaac Quincy added as a phone contact for all three protagonists",
+      unlock: "Two Noir filters for Snapmatic (usable as photo filters or a gameplay overlay) + Isaac added as a phone contact for all three protagonists",
       howto: "As Michael, find the 4 carved messages (Gentry Manor Hotel pool, Galileo Observatory, Los Santos City Hall, Oriental Theater), the sunken body off Fort Zancudo (needs Submersible, Kraken, or scuba suit), then read the letter in Solomon's office at night after \"Meltdown\" and blast open the Great Chaparral mine.",
       tip: "Richards Majestic is enterable 21:00-06:00 (yellow corona visible all day); the mine's boarded door needs explosives or a heavy weapon. Clue discovery is confirmed by a background sound.",
       guides: [

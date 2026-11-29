@@ -71,7 +71,7 @@ window.GTAV.tracker = {
       { id: "altruist-cult", name: "Altruist Cult Shootout", location: "Altruist Camp, Chiliad Mountain State Wilderness", recommended: false, tip: "Deliver 4 hitchhikers as Trevor to trigger the shootout: $100,000 total in four briefcases plus a respawning RPG; Trevor-only and it does NOT count toward the 14-event total" },
       { id: "duel", name: "Duel (Enhanced)", location: "Route 68, Grand Senora Desert", recommended: false, tip: "Win the duel and the Duke O' Death is yours - two of them spawn permanently (El Burro Heights and Grand Senora Desert); unlocked after Pulling Favors" },
       { id: "sea-plane", name: "Sea Plane (Enhanced)", location: "Cove east of RON Alternates Wind Farm", recommended: false, tip: "Rewards two Dodo seaplanes (Vinewood Hills lake and Galilee, Alamo Sea); afterward the Dodo is purchasable on Elitas Travel for $500,000; unlocked after Nervous Ron" },
-      { id: "monkey-mosaic", name: "Monkey Mosaic (Enhanced)", location: "Near Los Santos Customs, Burton", recommended: false, tip: "Enhanced edition exclusive; photograph the monkey mural" }
+      { id: "monkey-mosaic", name: "Monkey Mosaic (Enhanced)", location: "Near Los Santos Customs, Burton", recommended: false, tip: "Enhanced edition exclusive; photograph the masked street artist to unlock the Go Go Monkey Blista (killing him forfeits the car)" }
     ]
   },
   misc: {
