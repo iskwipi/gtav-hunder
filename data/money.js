@@ -69,7 +69,7 @@ window.GTAV.money = {
       stocks: [
         { name: "Betta Pharmaceuticals", ticker: "BET", market: "BAWSAQ", buy: "all cash on Monday before starting the mission", sell: "at ~50% return within 24 in-game hours (sell by Tuesday)", ret: "~50%" },
         { name: "Dollar Pills", ticker: "DOP", market: "LCN", buy: "all cash on Monday before starting the mission - the LCN fallback while BAWSAQ is offline", sell: "same window as Betta, within ~24 in-game hours", ret: "~100%" },
-        { name: "Bilkinton Research", ticker: "BIL", market: "LCN", buy: "after selling Betta/Dollar Pills, by Friday - buy the post-assassination dip", sell: "after the following Monday (~72h recovery, matures after ~72h more)", ret: "~100%+ (wiki screenshot shows 240%)" }
+        { name: "Bilkinton Research", ticker: "BIL", market: "LCN", buy: "after selling Betta/Dollar Pills, by Friday - buy the post-assassination dip", sell: "after the following Monday (~72h recovery, matures after ~72h more)", ret: "~100%+ (the wiki says Bilkinton can easily surpass 100%)" }
       ],
       who: ["F", "M", "T"],
       tip: "On Enhanced PC replace Betta with Dollar Pills on LCN since BAWSAQ is offline; keep a separate save slot before the mission."
@@ -79,7 +79,7 @@ window.GTAV.money = {
       mission: "The Multi Target Assassination",
       timing: "Wait until after The Big Score so the ~50-80% and ~300% returns multiply endgame cash - this is the biggest PC-viable payout.",
       stocks: [
-        { name: "Debonaire", ticker: "DEB", market: "LCN", buy: "all cash before starting the mission", sell: "at 50-80% return, one sleep to a couple of in-game days later", ret: "~50-80%" },
+        { name: "Debonaire", ticker: "DEB", market: "LCN", buy: "all cash before starting the mission", sell: "at ~50% return (post-patch potentially 60%+), one sleep to a couple of in-game days later", ret: "~50-60%" },
         { name: "Redwood", ticker: "RWC", market: "LCN", buy: "reinvest all proceeds immediately after selling Debonaire", sell: "48-96 in-game hours later at the ~300% peak (quicksave-reload to time it)", ret: "~300% (up to 350%+)" }
       ],
       who: ["F", "M", "T"],
@@ -90,7 +90,7 @@ window.GTAV.money = {
       mission: "The Vice Assassination",
       timing: "After The Big Score, alongside the other optional assassinations.",
       stocks: [
-        { name: "Fruit", ticker: "FRT", market: "BAWSAQ", buy: "before starting the mission", sell: "6-8 in-game hours later", ret: "~25-50%" },
+        { name: "Fruit", ticker: "FRT", market: "BAWSAQ", buy: "before starting the mission", sell: "6-8 in-game hours later", ret: "~25%" },
         { name: "Facade", ticker: "FAC", market: "BAWSAQ", buy: "after the mission, with the Fruit proceeds", sell: "48 in-game hours later", ret: "~33%" }
       ],
       who: ["F", "M", "T"],
@@ -101,7 +101,7 @@ window.GTAV.money = {
       mission: "The Bus Assassination",
       timing: "After The Big Score; invest nothing beforehand because the play only exists after the target dies.",
       stocks: [
-        { name: "Vapid", ticker: "VAP", market: "BAWSAQ", buy: "with all cash immediately after the mission", sell: "~48 in-game hours later at the ~100% peak", ret: "~100% (up to 148% reported)" }
+        { name: "Vapid", ticker: "VAP", market: "BAWSAQ", buy: "with all cash immediately after the mission", sell: "~48 in-game hours later at the ~100% peak", ret: "~100%" }
       ],
       who: ["F", "M", "T"],
       tip: "Vapid is BAWSAQ-only, so no stock profit on Enhanced PC; finish the mission quickly or the target's stock rebounds."
@@ -109,12 +109,12 @@ window.GTAV.money = {
     {
       id: "construction-assassination",
       mission: "The Construction Assassination",
-      timing: "Do it last, after The Big Score, to apply the final ~80% LCN multiplier to all remaining cash.",
+      timing: "Do it last, after The Big Score, to apply Gold Coast's final LCN boost (~50%, potentially 60%+) to all remaining cash.",
       stocks: [
-        { name: "Gold Coast", ticker: "GCD", market: "LCN", buy: "all cash before starting the mission", sell: "~24 in-game hours later at ~80%", ret: "~50-80%" }
+        { name: "Gold Coast", ticker: "GCD", market: "LCN", buy: "all cash before starting the mission", sell: "~24 in-game hours later at ~50% (potentially 60%+)", ret: "~50-60%" }
       ],
       who: ["F", "M", "T"],
-      tip: "Gold Coast is LCN, so the final and second-largest multiplier works fully on Enhanced PC."
+      tip: "Gold Coast is LCN, so the final and second-largest boost (~50%, potentially 60%+) works fully on Enhanced PC."
     }
   ],
   properties: [

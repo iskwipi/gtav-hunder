@@ -185,7 +185,7 @@ window.GTAV.collectibles = {
       counts100Note: null,
       unlock: "\"Waste Management\" achievement + $23,000 per barrel and a $250,000 completion bonus",
       howto: "Buy the Sonar Collections Dock for $250,000 (unlocked after \"The Merryweather Heist\") and recover all 30 underwater barrels using the dock's submarine.",
-      tip: "The dock is a Michael property, but any protagonist can collect the barrels once it is owned.",
+      tip: "The dock is purchasable by any protagonist (Death at Sea, its associated strand, remains Michael-only), and any protagonist can collect the barrels once it is owned.",
       guides: [
         { name: "MapGenie", url: "https://gta-5-map.com" },
         { name: "PowerPyx", url: "https://www.powerpyx.com/gta-v-all-nuclear-waste-locations/" }
