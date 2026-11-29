@@ -13,15 +13,14 @@ window.GTAV.resources = {
       "https://gta.fandom.com/wiki/Hao%27s_Special_Works",
       "https://gta.fandom.com/wiki/100%25_Completion_in_GTA_V",
       "https://gta.fandom.com/wiki/Random_Events_in_GTA_V",
-      "https://www.ign.com/wikis/gta-5/Cheats_and_Secrets",
-      "https://www.gamespot.com/articles/grand-theft-auto-v-enhanced-vs-legacy-pc-changes/1100-6528998/"
+      "https://www.ign.com/wikis/gta-5/Cheats_and_Secrets"
     ]
   },
   enhanced: {
     summary: "GTA V Enhanced hit PC on March 4, 2025 (Steam app 3240220) as a free upgrade bringing the PC build to parity with the PS5/Xbox Series X|S edition: ray-traced ambient occlusion and global illumination plus ray-traced shadows and reflections, AMD FSR1/FSR3 and NVIDIA DLSS 3 upscaling, SSD/DirectStorage fast loading, Dolby Atmos audio, and DualSense adaptive-trigger support. Story Mode content is unchanged and matches the PS5/XSX build - the same 69 story missions, Strangers and Freaks, and the enhanced-version extras (Peyote Plants, Monkey Mosaics, Murder Mystery, 60 random events instead of Legacy's 57) that do not count toward 100%. Story Mode and Online progress migrate one-time from Legacy, and a GTA+ membership is purchasable on PC for the first time.",
     hswStory: "HSW (Hao's Special Works) upgrades are GTA Online-only on every Enhanced platform: Rockstar's Newswire frames HSW entirely inside GTA Online (LS Car Meet auto shop, HSW Races, Time Trials, Premium Test Rides), and GTA Wiki confirms HSW is not available in Story Mode on PS5, Xbox Series X|S, or PC Enhanced - every story-mode achievement and 100% requirement is completable without touching HSW.",
     cheats: "Per Rockstar Support: \"Saving is allowed when cheat codes are enabled but achievements are temporarily disabled\" and \"Reloading a save or rebooting the console will reset all cheats and return the game to its previous state\" - so cheats block achievements only for the current session; reload a save or restart the game to re-enable them, and cheat-flagged saves never permanently lock achievements.",
-    achievementDelta: "Steam's own achievement API currently lists exactly 77 achievements for BOTH Legacy (app 271590) and Enhanced (app 3240220) with identical achievement keys (including the full Director Mode set), so the widely repeated \"Legacy 79 vs Enhanced 77\" delta is not supported by live Steam data; GameSpot's Enhanced-vs-Legacy article asserts a 77-vs-79 difference, but no source documents which two achievements were supposedly removed."
+    achievementDelta: "Steam's own achievement API currently lists exactly 77 achievements for BOTH Legacy (app 271590) and Enhanced (app 3240220) with identical achievement keys (including the full Director Mode set), so the widely repeated \"Legacy 79 vs Enhanced 77\" delta is not supported by live Steam data; no fetched source documents which two achievements were supposedly removed. Both Steam schema pages were fetched and compared directly on 2026-11-29."
   },
   links: [
     {
@@ -143,12 +142,6 @@ window.GTAV.resources = {
       url: "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/",
       type: "reference",
       note: "Store page: March 4, 2025 release; ray tracing, FSR/DLSS, DirectStorage, Dolby Atmos, BattlEye, one-time progress migration, GTA+ subscription."
-    },
-    {
-      name: "GameSpot - GTA V Enhanced vs Legacy on PC",
-      url: "https://www.gamespot.com/articles/grand-theft-auto-v-enhanced-vs-legacy-pc-changes/1100-6528998/",
-      type: "reference",
-      note: "Editorial comparison of the two PC editions; asserts a 77-vs-79 achievement delta that live Steam data does not show (both list 77)."
     }
   ]
 };
